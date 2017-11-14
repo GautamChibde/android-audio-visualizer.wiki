@@ -21,6 +21,6 @@ barVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
 // define custom number of bars you want in the visualizer between (10 - 256).
 barVisualizer.setDensity(70);
 
-// Set you media player to the visualizer. 
+// Set your media player to the visualizer. 
 barVisualizer.setPlayer(mediaPlayer);
 ```
