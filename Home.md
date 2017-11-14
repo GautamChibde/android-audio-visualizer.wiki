@@ -3,3 +3,4 @@
 Simple android library to give visualization effect to the Android [MediaPlayer](https://developer.android.com/reference/android/media/MediaPlayer.html).
 
 ## Visualizers
+* [LineVisualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Line-Visualizer)
