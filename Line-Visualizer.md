@@ -1,5 +1,3 @@
-# Line Visualizer
-
 ![Alt text](https://media.giphy.com/media/xUNd9MpCLNn3kLczWo/giphy.gif)  
 
 ## usage
