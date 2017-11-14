@@ -1,0 +1,26 @@
+![Alt text](https://media.giphy.com/media/xT1R9Y4UmD8cRYfrc4/giphy.gif)
+
+## Usage
+
+``` xml
+<com.chibde.audiovisulaizer.visualizer.BarVisualizer
+        android:id="@+id/visualizer"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"/>
+```
+
+In your java class
+
+``` java
+BarVisualizer barVisualizer = findViewById(R.id.visualizer);
+mediaPlayer = MediaPlayer.create(this, R.raw.you_music);
+
+// set custom color to the line.
+barVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
+
+// define custom number of bars you want in the visualizer between (10 - 256).
+barVisualizer.setDensity(70);
+
+// Set you media player to the visualizer. 
+barVisualizer.setPlayer(mediaPlayer);
+```
