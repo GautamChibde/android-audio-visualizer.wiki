@@ -22,6 +22,9 @@ mediaPlayer = MediaPlayer.create(this, R.raw.you_music);
 // set custom color to the line.
 lineVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
 
+// set the line with for the visualizer between 1-10 default 1.
+lineVisualizer.setStrokeWidth(1);
+
 // Set you media player to the visualizer. 
 lineVisualizer.setPlayer(mediaPlayer);
 ```
