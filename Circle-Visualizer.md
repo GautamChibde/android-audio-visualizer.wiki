@@ -21,6 +21,9 @@ circleVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
 // Customize the size of the circle. by defalut multipliers is 1.
 circleVisualizer.setRadiusMultiplier(1.2f);
 
+// set the line with for the visualizer between 1-10 default 1.
+circleVisualizer.setStrokeWidth(1);
+
 // Set you media player to the visualizer. 
 circleVisualizer.setPlayer(mediaPlayer);
 ```
