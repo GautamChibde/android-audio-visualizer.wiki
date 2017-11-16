@@ -20,7 +20,7 @@ LineVisualizer lineVisualizer = findViewById(R.id.visualizer);
 mediaPlayer = MediaPlayer.create(this, R.raw.you_music);
 
 // set custom color to the line.
-lineVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
+lineVisualizer.setColor(ContextCompat.getColor(this, R.color.your_color));
 
 // set the line with for the visualizer between 1-10 default 1.
 lineVisualizer.setStrokeWidth(1);
