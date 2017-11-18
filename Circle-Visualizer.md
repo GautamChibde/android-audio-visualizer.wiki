@@ -18,7 +18,7 @@ mediaPlayer = MediaPlayer.create(this, R.raw.you_music);
 // set custom color to the line.
 circleVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
 
-// Customize the size of the circle. by defalut multipliers is 1.
+// Customize the size of the circle. by default multipliers is 1.
 circleVisualizer.setRadiusMultiplier(1.2f);
 
 // set the line with for the visualizer between 1-10 default 1.
