@@ -1,6 +1,6 @@
-![Alt text](https://media.giphy.com/media/xUNd9W8BqFSia9UjYs/giphy.gif)
+<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264189/giphy_2_ehid4v.gif"></h1>
 
-## usage
+## Usage
 
 add **CircleBarVisualizer** to you XML layout.
 
