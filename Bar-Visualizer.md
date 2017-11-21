@@ -1,4 +1,6 @@
-<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264189/giphy_qak1sa.gif"></h1>
+<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264189/giphy_qak1sa.gif">
+</h1>
+
 ## Usage
 
 ``` xml
