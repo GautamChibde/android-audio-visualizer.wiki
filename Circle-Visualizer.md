@@ -1,4 +1,4 @@
-![Alt text](https://media.giphy.com/media/xT1Ra7uWKuV1g23Ruw/giphy.gif)  
+<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264188/giphy_1_y3cbv3.gif"></h1> 
 
 ## Usage
 
