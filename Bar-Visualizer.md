@@ -1,5 +1,4 @@
-![Alt text](https://media.giphy.com/media/xT1R9Y4UmD8cRYfrc4/giphy.gif)
-
+<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264189/giphy_qak1sa.gif"></h1>
 ## Usage
 
 ``` xml
