@@ -1,6 +1,6 @@
-![Alt text](https://media.giphy.com/media/xUNda7SWNfxsrVVfVe/giphy.gif)  
+<h1 align="center"> <img src="http://res.cloudinary.com/dvkxfgprc/image/upload/v1511264188/giphy_3_fsiysm.gif"></h1>
 
-## usage
+## Usage
 
 add **LineVisualizer** to you xml layout.
 
