@@ -28,3 +28,6 @@ lineBarVisualizer.setDensity(70);
 // Set you media player to the visualizer. 
 lineBarVisualizer.setPlayer(mediaPlayer);
 ```
+
+<h1 align="center"> Density greater then 256</h1>
+<h1 align="center"> <img src="https://media.giphy.com/media/l4Epd4XHeUjdMlNMA/giphy.gif"></h1>
