@@ -13,4 +13,4 @@ You can refer to [sample](https://github.com/GautamChibde/android-audio-visualiz
 
 ## Note
 
-Use of the visualizer requires the permission android.permission.RECORD_AUDIO so make sure to add it to your manifest file.  
+Use of the visualizer requires the permission **android.permission.RECORD_AUDIO** so make sure to add it to your manifest file.  
