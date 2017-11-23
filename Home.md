@@ -10,3 +10,7 @@ Simple android library to give visualization effect to the Android [MediaPlayer]
 * [Line Bar Visualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Line-Bar-Visualizer)
 
 You can refer to [sample](https://github.com/GautamChibde/android-audio-visualizer/tree/master/sample) code provided in the repo for reference.
+
+## Note
+
+Use of the visualizer requires the permission android.permission.RECORD_AUDIO so make sure to add it to your manifest file.  
