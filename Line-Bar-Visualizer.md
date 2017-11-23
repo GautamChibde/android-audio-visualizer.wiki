@@ -31,3 +31,7 @@ lineBarVisualizer.setPlayer(mediaPlayer);
 
 <h1 align="center"> Density greater then 256</h1>
 <h1 align="center"> <img src="https://media.giphy.com/media/l4Epd4XHeUjdMlNMA/giphy.gif"></h1>
+
+## Note
+
+Use of the visualizer requires the permission **android.permission.RECORD_AUDIO** so make sure to add it to your manifest file. 
