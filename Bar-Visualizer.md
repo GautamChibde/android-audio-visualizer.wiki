@@ -25,3 +25,7 @@ barVisualizer.setDensity(70);
 // Set your media player to the visualizer. 
 barVisualizer.setPlayer(mediaPlayer);
 ```
+
+## Note
+
+Use of the visualizer requires the permission **android.permission.RECORD_AUDIO** so make sure to add it to your manifest file. 
