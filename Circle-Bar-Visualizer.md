@@ -25,3 +25,6 @@ circleBarVisualizer.setColor(ContextCompat.getColor(this, R.color.your_color));
 // Set you media player to the visualizer. 
 circleBarVisualizer.setPlayer(mediaPlayer);
 ```
+## Note
+
+Use of the visualizer requires the permission **android.permission.RECORD_AUDIO** so make sure to add it to your manifest file. 
