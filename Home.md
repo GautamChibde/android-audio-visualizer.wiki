@@ -7,5 +7,6 @@ Simple android library to give visualization effect to the Android [MediaPlayer]
 * [BarVisualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Bar-Visualizer)
 * [CircleVisualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Circle-Visualizer)
 * [Circle Bar Visualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Circle-Bar-Visualizer)
+* [Line Bar Visualizer](https://github.com/GautamChibde/android-audio-visualizer/wiki/Line-Bar-Visualizer)
 
 You can refer to [sample](https://github.com/GautamChibde/android-audio-visualizer/tree/master/sample) code provided in the repo for reference.
