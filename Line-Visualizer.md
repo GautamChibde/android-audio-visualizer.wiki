@@ -26,7 +26,7 @@ lineVisualizer.setColor(ContextCompat.getColor(this, R.color.your_color));
 lineVisualizer.setStrokeWidth(1);
 
 // Set you media player to the visualizer. 
-lineVisualizer.setPlayer(mediaPlayer);
+lineVisualizer.setPlayer(mediaPlayer.getAudioSessionId());
 ```
 
 ## Note
