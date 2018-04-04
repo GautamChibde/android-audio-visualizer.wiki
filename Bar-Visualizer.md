@@ -23,7 +23,7 @@ barVisualizer.setColor(ContextCompat.getColor(this, R.color.you_color));
 barVisualizer.setDensity(70);
 
 // Set your media player to the visualizer. 
-barVisualizer.setPlayer(mediaPlayer);
+barVisualizer.setPlayer(mediaPlayer.getAudioSessionId());
 ```
 
 ## Note
