@@ -25,7 +25,7 @@ circleVisualizer.setRadiusMultiplier(1.2f);
 circleVisualizer.setStrokeWidth(1);
 
 // Set you media player to the visualizer. 
-circleVisualizer.setPlayer(mediaPlayer);
+circleVisualizer.setPlayer(mediaPlayer.getAudioSessionId());
 ```
 
 ## Note
