@@ -23,7 +23,7 @@ mediaPlayer = MediaPlayer.create(this, R.raw.you_music);
 circleBarVisualizer.setColor(ContextCompat.getColor(this, R.color.your_color));
 
 // Set you media player to the visualizer. 
-circleBarVisualizer.setPlayer(mediaPlayer);
+circleBarVisualizer.setPlayer(mediaPlayer.getAudioSessionId());
 ```
 ## Note
 
