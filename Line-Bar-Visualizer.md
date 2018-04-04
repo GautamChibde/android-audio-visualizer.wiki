@@ -26,7 +26,7 @@ lineBarVisualizer.setColor(ContextCompat.getColor(this, R.color.your_color));
 lineBarVisualizer.setDensity(70);
 
 // Set you media player to the visualizer. 
-lineBarVisualizer.setPlayer(mediaPlayer);
+lineBarVisualizer.setPlayer(mediaPlayer.getAudioSessionId());
 ```
 
 <h1 align="center"> Density greater then 256</h1>
